@@ -136,7 +136,7 @@ export default function HomePage() {
       colors: ['#ced4da', '#6c757d', '#adb5bd', '#f8f9fa']
     });
 
-    const safeTitle = (title || 'zenthlyr_media').replace(/[^a-zA-Z0-9_\-]/g, '_').slice(0, 40);
+    const safeTitle = (title || 'zenthmext_media').replace(/[^a-zA-Z0-9_\-]/g, '_').slice(0, 40);
     const downloadFilename = `${safeTitle}.${fmt.ext}`;
 
     // Pass the format target url, filename, AND original webpage url so backend can mux with FFMPEG

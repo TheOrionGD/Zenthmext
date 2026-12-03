@@ -24,7 +24,7 @@ export function SpatialWindow({ children, title, subtitle, className = "" }) {
           <div className="flex items-center gap-2.5 px-5 py-1.5 rounded-full bg-[var(--card-glass)] border border-[var(--border-glass)] shadow-sm">
             <div className="w-10 h-1 rounded-full bg-[var(--text-muted)] opacity-60" />
             <span className="text-xs font-mono font-semibold tracking-widest uppercase opacity-85 text-[#F4F5F6]">
-              ZENTHLYR
+              ZENTHMEXT
             </span>
           </div>
 

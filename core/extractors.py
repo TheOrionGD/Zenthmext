@@ -195,7 +195,7 @@ async def extract_pinterest_direct(url: str, platform: Dict[str, Any]) -> Option
     return None
 
 def parse_extracted_info(info: Dict[str, Any], platform: Dict[str, Any], original_url: str) -> Dict[str, Any]:
-    title = info.get("title") or info.get("description") or f"Zenthlyr Media Capture"
+    title = info.get("title") or info.get("description") or f"Zenthmext Media Capture"
     if len(title) > 90:
         title = title[:87] + "..."
 

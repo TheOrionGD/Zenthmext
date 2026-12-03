@@ -18,7 +18,7 @@ export default function SettingsPage() {
   const [engineStatus, setEngineStatus] = useState({ state: 'Online', latency: '24ms' });
 
   const handleClearCache = () => {
-    localStorage.removeItem('zenthlyr_history');
+    localStorage.removeItem('zenthmext_history');
     clearHistory();
     setCacheCleared(true);
     setTimeout(() => setCacheCleared(false), 2500);
@@ -135,7 +135,7 @@ export default function SettingsPage() {
           {/* Version Pill */}
           <div className="text-center pt-2">
             <span className="text-[11px] font-mono text-[var(--text-muted)]">
-              ZENTHLYR &bull; Build 2.0.4-spatial &bull; Spatial UI Spec
+              ZENTHMEXT &bull; Build 2.0.4-spatial &bull; Spatial UI Spec
             </span>
           </div>
         </div>

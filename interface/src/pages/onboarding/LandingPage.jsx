@@ -38,16 +38,16 @@ export default function LandingPage() {
 
   const FAQS = [
     {
-      q: "What is ZENTHLYR and how does it work?",
-      a: "ZENTHLYR is a high-performance spatial media capture system. You simply copy any media link from YouTube, Spotify, TikTok, Instagram, Pinterest, or X and paste it into the extraction deck. The engine analyzes the link in under 3 seconds, unlocks the highest original quality (up to 4K video or 320kbps MP3 audio), and saves it straight to your local storage vault with zero ads and zero quality degradation."
+      q: "What is ZENTHMEXT and how does it work?",
+      a: "ZENTHMEXT is a high-performance spatial media capture system. You simply copy any media link from YouTube, Spotify, TikTok, Instagram, Pinterest, or X and paste it into the extraction deck. The engine analyzes the link in under 3 seconds, unlocks the highest original quality (up to 4K video or 320kbps MP3 audio), and saves it straight to your local storage vault with zero ads and zero quality degradation."
     },
     {
       q: "Is it completely free and private?",
-      a: "Yes, 100%. ZENTHLYR requires no account creation, no subscriptions, and has no hidden watermarks. Because the core engine runs locally on your machine, your URL history and downloaded media remain entirely private on your device."
+      a: "Yes, 100%. ZENTHMEXT requires no account creation, no subscriptions, and has no hidden watermarks. Because the core engine runs locally on your machine, your URL history and downloaded media remain entirely private on your device."
     },
     {
       q: "Why do downloaded videos play in Full HD / 4K with audio when other downloaders fail?",
-      a: "Many modern platforms like YouTube split high-definition video (1080p, 1440p, 4K) and audio into separate un-muxed streams. Conventional online downloaders fail or drop to 360p. ZENTHLYR includes a bundled FFMPEG stream pipeline that downloads both tracks simultaneously and merges them into a single, crystal-clear MP4 file compatible with every media player."
+      a: "Many modern platforms like YouTube split high-definition video (1080p, 1440p, 4K) and audio into separate un-muxed streams. Conventional online downloaders fail or drop to 360p. ZENTHMEXT includes a bundled FFMPEG stream pipeline that downloads both tracks simultaneously and merges them into a single, crystal-clear MP4 file compatible with every media player."
     },
     {
       q: "Where do my downloaded media files go?",
@@ -81,7 +81,7 @@ export default function LandingPage() {
             className="inline-flex items-center gap-2.5 px-5 py-2 rounded-full vision-card border border-[var(--border-glass)] text-xs font-mono text-[#F4F5F6] mb-8 shadow-md"
           >
             <Sparkles className="w-4 h-4 text-[#F4F5F6]" />
-            <span className="tracking-wider uppercase font-semibold">ZENTHLYR &bull; SPATIAL COMPUTING RELEASE 2.0</span>
+            <span className="tracking-wider uppercase font-semibold">ZENTHMEXT &bull; SPATIAL COMPUTING RELEASE 2.0</span>
           </motion.div>
 
           <h1 className="text-5xl sm:text-7xl md:text-8xl font-black tracking-tight text-[#F4F5F6] spatial-hero-title leading-[1.05] mb-6">
@@ -130,7 +130,7 @@ export default function LandingPage() {
               <div className="w-3.5 h-3.5 rounded-full bg-[#D9DDE0]/90" />
             </div>
             <div className="px-5 py-1.5 rounded-full bg-[var(--card-glass)] border border-[var(--border-glass)] text-xs font-mono font-semibold text-[#D9DDE0] tracking-wider">
-              ZENTHLYR EXTRACTION CORE // LIVE CANVASES
+              ZENTHMEXT EXTRACTION CORE // LIVE CANVASES
             </div>
             <span className="text-xs font-mono text-[#AEB5BB]">ULTRAWIDE 1440PX</span>
           </div>
@@ -191,7 +191,7 @@ export default function LandingPage() {
               </div>
               <h3 className="text-2xl font-bold text-[#F4F5F6] mb-3">Copy & Paste URL</h3>
               <p className="text-sm text-[#AEB5BB] leading-relaxed">
-                Find a video, music track, or photo on any social media app or website. Copy the link and paste it into the ZENTHLYR extraction bar (or click "Paste" to auto-fill).
+                Find a video, music track, or photo on any social media app or website. Copy the link and paste it into the ZENTHMEXT extraction bar (or click "Paste" to auto-fill).
               </p>
             </div>
             <div className="mt-8 pt-4 border-t border-[var(--border-glass)] text-xs font-mono text-[#AEB5BB]">
@@ -248,7 +248,7 @@ export default function LandingPage() {
               A high-precision system built for humans.
             </h2>
             <p className="text-base sm:text-lg text-[#E2E6E9] spatial-section-desc leading-relaxed mb-8">
-              Traditional web downloaders are cluttered with intrusive ads, broken redirects, and low-resolution 360p caps. ZENTHLYR was engineered from the ground up to feel like an authentic spatial operating system: minimal, expansive, mathematically precise, and privacy-first.
+              Traditional web downloaders are cluttered with intrusive ads, broken redirects, and low-resolution 360p caps. ZENTHMEXT was engineered from the ground up to feel like an authentic spatial operating system: minimal, expansive, mathematically precise, and privacy-first.
             </p>
             
             <div className="space-y-3 mb-8">
@@ -411,11 +411,11 @@ export default function LandingPage() {
                   </div>
                   <div>
                     <h3 className="text-xl sm:text-2xl font-bold text-[#F4F5F6]">
-                      {legalModal === 'about' && 'About ZENTHLYR'}
+                      {legalModal === 'about' && 'About ZENTHMEXT'}
                       {legalModal === 'privacy' && 'Privacy Policy'}
                       {legalModal === 'terms' && 'Terms & Conditions'}
                     </h3>
-                    <span className="text-xs font-mono text-[#AEB5BB]">ZENTHLYR Architectural Disclosure</span>
+                    <span className="text-xs font-mono text-[#AEB5BB]">ZENTHMEXT Architectural Disclosure</span>
                   </div>
                 </div>
                 <button
@@ -431,10 +431,10 @@ export default function LandingPage() {
                 {legalModal === 'about' && (
                   <>
                     <p>
-                      <strong>ZENTHLYR</strong> was conceived to solve a universal annoyance: the broken, ad-ridden, low-quality state of modern media downloading. Traditional downloaders bombard users with popups, malware risks, and degraded 360p video files.
+                      <strong>ZENTHMEXT</strong> was conceived to solve a universal annoyance: the broken, ad-ridden, low-quality state of modern media downloading. Traditional downloaders bombard users with popups, malware risks, and degraded 360p video files.
                     </p>
                     <p>
-                      We built ZENTHLYR with an Apple Vision Pro spatial aesthetic—monochromatic light steel glass, floating depth, and genuine sub-3-second serverless execution. By bundling a zero-install FFMPEG engine directly into the core, ZENTHLYR downloads split 4K video streams and audio simultaneously, assembling genuine master files right on your machine.
+                      We built ZENTHMEXT with an Apple Vision Pro spatial aesthetic—monochromatic light steel glass, floating depth, and genuine sub-3-second serverless execution. By bundling a zero-install FFMPEG engine directly into the core, ZENTHMEXT downloads split 4K video streams and audio simultaneously, assembling genuine master files right on your machine.
                     </p>
                     <div className="vision-card rounded-2xl p-5 border border-[var(--border-glass)] space-y-2">
                       <div className="font-bold text-[#F4F5F6]">Architecture Highlights:</div>
@@ -453,7 +453,7 @@ export default function LandingPage() {
                       <strong>Your privacy is an absolute guarantee, not an afterthought.</strong>
                     </p>
                     <p>
-                      <strong>1. No Accounts or Tracking:</strong> ZENTHLYR does not require an account, email address, or phone number. We do not use advertising trackers, analytical cookies, or third-party behavioral pixels.
+                      <strong>1. No Accounts or Tracking:</strong> ZENTHMEXT does not require an account, email address, or phone number. We do not use advertising trackers, analytical cookies, or third-party behavioral pixels.
                     </p>
                     <p>
                       <strong>2. Local Device Processing:</strong> Downloaded media files are saved directly to your local computer's storage vault (<code>P:\Downlayer\vault</code>). We never upload your downloaded videos, audios, or photos to any external cloud server.
@@ -467,13 +467,13 @@ export default function LandingPage() {
                 {legalModal === 'terms' && (
                   <>
                     <p>
-                      <strong>By using ZENTHLYR, you agree to the following ethical usage terms:</strong>
+                      <strong>By using ZENTHMEXT, you agree to the following ethical usage terms:</strong>
                     </p>
                     <p>
-                      <strong>1. Personal Archival & Fair Use:</strong> ZENTHLYR is designed for personal archival, offline viewing, content verification, and fair use research. You are responsible for ensuring that your downloads respect copyright laws and the intellectual property rights of content creators.
+                      <strong>1. Personal Archival & Fair Use:</strong> ZENTHMEXT is designed for personal archival, offline viewing, content verification, and fair use research. You are responsible for ensuring that your downloads respect copyright laws and the intellectual property rights of content creators.
                     </p>
                     <p>
-                      <strong>2. No Commercial Redistribution:</strong> You may not use ZENTHLYR to rip and resell copyrighted material or distribute unauthorized copies for commercial profit.
+                      <strong>2. No Commercial Redistribution:</strong> You may not use ZENTHMEXT to rip and resell copyrighted material or distribute unauthorized copies for commercial profit.
                     </p>
                     <p>
                       <strong>3. As-Is Operation:</strong> The software is provided as-is without warranties. Extraction depends on public stream availability from third-party media platforms.
@@ -493,7 +493,7 @@ export default function LandingPage() {
             Z
           </div>
           <div>
-            <div className="font-mono font-bold text-[#F4F5F6] text-sm">ZENTHLYR</div>
+            <div className="font-mono font-bold text-[#F4F5F6] text-sm">ZENTHMEXT</div>
             <span>Spatial Media Extraction Architecture &bull; System 2.0</span>
           </div>
         </div>
@@ -533,7 +533,7 @@ export default function LandingPage() {
         </div>
 
         <div className="text-[11px] font-mono text-[#70777E]">
-          &copy; 2026 ZENTHLYR &bull; Monochromatic Light Steel
+          &copy; 2026 ZENTHMEXT &bull; Monochromatic Light Steel
         </div>
       </footer>
     </div>

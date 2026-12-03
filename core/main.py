@@ -14,7 +14,7 @@ import imageio_ffmpeg
 from extractors import extract_media_info, PLATFORM_SIGNATURES
 
 app = FastAPI(
-    title="ZENTHLYR Spatial Core API",
+    title="ZENTHMEXT Spatial Core API",
     description="Spatial UI High-Fidelity Universal Media Extraction Engine",
     version="1.0.0"
 )
@@ -61,7 +61,7 @@ async def batch_analyze_urls(req: BatchAnalyzeRequest):
 async def health_check():
     return {
         "status": "online",
-        "system": "ZENTHLYR",
+        "system": "ZENTHMEXT",
         "engine": "Spatial UI Core",
         "downloads_dir": str(ROOT_DOWNLOADS_DIR),
         "ffmpeg": bool(FFMPEG_EXE),
@@ -141,7 +141,7 @@ async def list_downloaded_assets():
 @app.get("/api/download")
 async def stream_download(
     url: str = Query(..., description="Direct media target URL or original video URL"),
-    filename: str = Query("zenthlyr_media.mp4", description="Output filename for user download"),
+    filename: str = Query("zenthmext_media.mp4", description="Output filename for user download"),
     source_url: str = Query(None, description="Original webpage source URL for FFMPEG muxing"),
     format_id: str = Query(None, description="Specific format id selected")
 ):

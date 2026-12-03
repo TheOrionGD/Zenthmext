@@ -17,7 +17,7 @@ async def run_fast_downloads():
             formats = info.get("formats", [])
             if formats:
                 fmt = formats[0]
-                filename = f"zenthlyr_{cat.lower().replace('-', '_')}.{fmt['ext']}"
+                filename = f"zenthmext_{cat.lower().replace('-', '_')}.{fmt['ext']}"
                 file_dest = ROOT_DOWNLOADS_DIR / filename
                 
                 req = client.build_request("GET", fmt["url"])

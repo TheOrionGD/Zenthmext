@@ -1,6 +1,6 @@
-# ZENTHLYR (Spatial UI Universal Media Downloader)
+# Zenthmext (Spatial UI Universal Media Downloader)
 
-**ZENTHLYR** is a spatial UI media extraction system engineered with a multi-page React architecture and an ultra-fast Python extraction core.
+**Zenthmext** is a spatial UI media extraction system engineered with a multi-page React architecture and an ultra-fast Python extraction core.
 
 ---
 

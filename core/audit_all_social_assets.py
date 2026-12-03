@@ -47,7 +47,7 @@ SOCIAL_MEDIA_TEST_SUITE = [
 
 async def run_social_media_asset_audit():
     print("=" * 65)
-    print("ZENTHLYR: UNIVERSAL SOCIAL MEDIA ASSET DOWNLOAD AUDIT")
+    print("ZENTHMEXT: UNIVERSAL SOCIAL MEDIA ASSET DOWNLOAD AUDIT")
     print(f"Target Directory: {ROOT_DOWNLOADS_DIR}")
     print(f"FFMPEG Binary: {FFMPEG_PATH}")
     print("=" * 65)

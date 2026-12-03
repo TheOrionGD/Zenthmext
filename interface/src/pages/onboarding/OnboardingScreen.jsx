@@ -47,7 +47,7 @@ export default function OnboardingScreen() {
     if (currentSlide < ONBOARDING_SLIDES.length - 1) {
       setCurrentSlide(prev => prev + 1);
     } else {
-      localStorage.setItem('zenthlyr_onboarded', 'true');
+      localStorage.setItem('zenthmext_onboarded', 'true');
       navigate('/welcome');
     }
   };
@@ -104,7 +104,7 @@ export default function OnboardingScreen() {
         <div className="flex items-center justify-between gap-4 pt-4 border-t border-[var(--border-glass)]">
           <button
             onClick={() => {
-              localStorage.setItem('zenthlyr_onboarded', 'true');
+              localStorage.setItem('zenthmext_onboarded', 'true');
               navigate('/welcome');
             }}
             className="text-xs font-semibold text-[var(--text-muted)] hover:text-[var(--text-primary)] transition-colors px-4 py-2"
@@ -117,7 +117,7 @@ export default function OnboardingScreen() {
             onClick={handleNext}
             icon={<ArrowRight className="w-4 h-4" />}
           >
-            {currentSlide === ONBOARDING_SLIDES.length - 1 ? 'Enter Zenthlyr' : 'Continue'}
+            {currentSlide === ONBOARDING_SLIDES.length - 1 ? 'Enter Zenthmext' : 'Continue'}
           </VisionButton>
         </div>
       </SpatialWindow>

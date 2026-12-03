@@ -10,13 +10,13 @@ export function TermsPage() {
     <div className="min-h-screen p-4 sm:p-8 flex flex-col items-center justify-start pb-32">
       <SpatialWindow
         title="Terms of Service"
-        subtitle="Legal guidelines for using the ZENTHLYR Spatial Downloader"
+        subtitle="Legal guidelines for using the ZENTHMEXT Spatial Downloader"
       >
         <div className="space-y-6 text-xs sm:text-sm text-[var(--text-muted)] leading-relaxed">
           <section className="vision-card p-5 rounded-2xl border border-[var(--border-glass)]">
             <h3 className="text-base font-bold text-[var(--text-primary)] mb-2">1. Permitted Use</h3>
             <p>
-              ZENTHLYR provides utility tools to access, process, and download personal and public media content. You agree to use the service strictly in compliance with applicable local and international copyright laws and fair-use standards.
+              ZENTHMEXT provides utility tools to access, process, and download personal and public media content. You agree to use the service strictly in compliance with applicable local and international copyright laws and fair-use standards.
             </p>
           </section>
 
@@ -56,13 +56,13 @@ export function PrivacyPage() {
     <div className="min-h-screen p-4 sm:p-8 flex flex-col items-center justify-start pb-32">
       <SpatialWindow
         title="Privacy Policy"
-        subtitle="How ZENTHLYR safeguards your privacy and data"
+        subtitle="How ZENTHMEXT safeguards your privacy and data"
       >
         <div className="space-y-6 text-xs sm:text-sm text-[var(--text-muted)] leading-relaxed">
           <section className="vision-card p-5 rounded-2xl border border-[var(--border-glass)]">
             <h3 className="text-base font-bold text-[var(--text-primary)] mb-2">1. Zero Log Guarantee</h3>
             <p>
-              ZENTHLYR operates without user accounts. We do not store, track, or sell your submitted URLs, IP addresses, or downloaded files on external databases.
+              ZENTHMEXT operates without user accounts. We do not store, track, or sell your submitted URLs, IP addresses, or downloaded files on external databases.
             </p>
           </section>
 

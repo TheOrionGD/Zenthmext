@@ -22,7 +22,7 @@ async def run_download_tests():
             
             if formats:
                 fmt = formats[0]
-                filename = f"zenthlyr_{cat.lower().replace('-', '_')}.{fmt['ext']}"
+                filename = f"zenthmext_{cat.lower().replace('-', '_')}.{fmt['ext']}"
                 file_dest = ROOT_DOWNLOADS_DIR / filename
                 
                 print(f"Downloading stream from {fmt['url'][:60]}... -> {filename}")

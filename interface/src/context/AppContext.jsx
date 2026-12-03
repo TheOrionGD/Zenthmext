@@ -5,13 +5,13 @@ const AppContext = createContext();
 export function AppProvider({ children }) {
   // Theme state: default dark for authentic visionOS
   const [theme, setTheme] = useState(() => {
-    return localStorage.getItem('zenthlyr_theme') || 'dark';
+    return localStorage.getItem('zenthmext_theme') || 'dark';
   });
 
   // Download History
   const [history, setHistory] = useState(() => {
     try {
-      const saved = localStorage.getItem('zenthlyr_history');
+      const saved = localStorage.getItem('zenthmext_history');
       return saved ? JSON.parse(saved) : [];
     } catch {
       return [];
@@ -21,7 +21,7 @@ export function AppProvider({ children }) {
   // User Preferences
   const [preferences, setPreferences] = useState(() => {
     try {
-      const saved = localStorage.getItem('zenthlyr_prefs');
+      const saved = localStorage.getItem('zenthmext_prefs');
       return saved ? JSON.parse(saved) : {
         autoDownloadSeconds: 3,
         autoDownloadEnabled: true,
@@ -56,17 +56,17 @@ export function AppProvider({ children }) {
     } else {
       root.classList.remove('dark');
     }
-    localStorage.setItem('zenthlyr_theme', theme);
+    localStorage.setItem('zenthmext_theme', theme);
   }, [theme]);
 
   // Sync History
   useEffect(() => {
-    localStorage.setItem('zenthlyr_history', JSON.stringify(history));
+    localStorage.setItem('zenthmext_history', JSON.stringify(history));
   }, [history]);
 
   // Sync Preferences
   useEffect(() => {
-    localStorage.setItem('zenthlyr_prefs', JSON.stringify(preferences));
+    localStorage.setItem('zenthmext_prefs', JSON.stringify(preferences));
   }, [preferences]);
 
   const toggleTheme = () => {

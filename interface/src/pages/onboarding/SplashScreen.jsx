@@ -34,13 +34,13 @@ export default function SplashScreen() {
             />
             <img 
               src="/logo.png" 
-              alt="ZENTHLYR Spatial Logo" 
+              alt="ZENTHMEXT Spatial Logo" 
               className="w-full h-full object-cover scale-105"
             />
           </div>
 
           <h1 className="text-4xl sm:text-5xl font-black tracking-tighter text-[#F4F5F6] spatial-hero-title mb-2 font-mono">
-            ZENTHLYR
+            ZENTHMEXT
           </h1>
           <p className="text-sm font-semibold tracking-widest uppercase text-[#D9DDE0] spatial-hero-subtitle mb-8">
             Spatial UI Universal Media Intelligence
